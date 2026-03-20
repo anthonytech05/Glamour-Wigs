@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLAMOUR WIGS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- nav starts here -->
+     <nav>
+        <h1>Glamour wigs</h1>
+
+        <ul class="links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#service">Service</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#review">Review</a></li>
+        </ul>
+
+        <div>
+         <button class="cart-btn" onclick="toggleCart()">
+            🛒 Cart
+         <div class="cart-count" id="cartCount">0</div>
+         </button>
+        </div>
+     </nav>
+     <!-- nav ends here -->
+
+
+     <!-- section starts here -->
+<section class="coffee-section" id="about">
+
+    <div class="container">
+
+    <!-- LEFT CONTENT -->
+    <div class="text-content" data-aos="fade-left">
+
+        <h1>Where Every Hair <em>Tells a Story</em></h1>
+        <p>Premium quality wigs crafted for the bold, the elegant, and the beautifully fearless. Ships worldwide — because beauty knows no borders.</p>
+
+    <div class="features">
+
+    <div>
+        <h3>500+</h3>
+        <p>Happy Client</p>
+    </div>
+
+    <div>
+        <h3>50+</h3>
+        <p>Wig Style</p>
+    </div>
+
+    <div>
+        <h3>20+</h3>
+        <p>Countries</p>
+    </div>
+
+    </div>
+
+    <div class="buttons">
+        <a href="#" class="btn-primary">Shop the collection</a>
+        <a href="https://wa.me/2348027626795" class="btn-secondary" target="_blank">
+       <svg class="wa-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+     </svg>Chat with Us</a>
+    </div>
+
+    </div>
+
+<!-- RIGHT IMAGES -->
+    <div class="image-content" data-aos="fade-up-left">
+
+        <img src="images/smiling lady wig.webp" class="big-img">
+
+    <div class="small-images">
+        <img src="images/twin gold.jpg">
+        <img src="images/wig 1.jpeg">
+    </div>
+
+    </div>
+
+    </div>
+      </section>
+      <!-- section ends here -->
+
+
+      <!-- div starts here -->
+        <div class="top-features">
+            <div class="feature">💇 100% Human Hair</div>
+            <div class="feature">🌿 Tangle-Free Guarantee</div>
+            <div class="feature">📦 Fast Worldwide Shipping</div>
+            <div class="feature">💬 24/7 WhatsApp Support</div>
+        </div>
+        <!-- div ends here -->
+
+
+        <!-- hero-section starts here -->
+         <section id="collection">
+            <div class="collection-title">
+                <span class="line"></span>
+                <h4>Our Collection</h4>
+                <span class="line"></span>
+            </div>
+
+            <div class="top-section">
+                <h2>Find Your<em>Signature Look</em></h2>
+                <p>From sleek lace fronts to voluminous curls — every style crafted for queens who refuse to compromise.</p>
+            </div>
+
+            <div class="btn">
+                <button onclick="filterProducts('all', this)">All Style</button>
+                <button onclick="filterProducts('lace', this)">Lace Front</button>
+                <button onclick="filterProducts('curly', this)">Curly</button>
+                <button onclick="filterProducts('straight', this)">Straight</button>
+                <button onclick="filterProducts('colored', this)">Colored</button>
+                <button onclick="filterProducts('short', this)">Short</button>
+            </div>
+
+            <div class="product-grid" data-aos="fade-up-left">
+                <div class="content">
+                    <img src="images/silk lace.webp" alt="">
+                    <span class="special">Best Seller</span>
+
+                    <div class="small">Lace</div>
+                    <h4>Silk Straight Lace Front</h4>
+                    <div class="star">⭐⭐⭐⭐⭐(23)</div>
+                    <p>Flawlessly smooth silky-straight lace front, 180% density, swiss,lace,natural hairline..</p>
+                    <div>₦45,000</div>
+                    <button>add to cart</button>
+                </div>
+
+                <div class="content">
+                    <img src="images/Bouncy png.jpg" alt="">
+                    <span class="pro">New</span>
+
+                    <div class="small">Lace</div>
+                    <h4>Bouncy Body Wave</h4>
+                    <div class="star">⭐⭐⭐⭐⭐(26)</div>
+                    <p>Lucious body wave with natural bounce,150% density, pre-plucked hairline</p>
+                    
+                    <div class="product-down">
+                        <div>₦38,000</div>
+                        <strike>₦44,000</strike>
+                    </div>
+                    <button>add to cart</button>
+                </div>
+
+                <div class="content">
+                    <img src="images/Goddess wig.webp" alt="">
+                    <div class="small">Curly</div>
+                    <h4>Deep curly Goddess</h4>
+                    <div class="star">⭐⭐⭐⭐⭐(29)</div>
+                    <p>Defined curls that command every room. Moisture-rich, 200% density for..</p>
+                    <div>₦42,000</div>
+                    <button>add to cart</button>
+                </div>
+
+                <div class="content">
+                    <img src="images/Platinum blonde.jpg" alt="">
+                    <span class="hot">Hot</span>
+
+                    <div class="small">Colored</div>
+                    <h4>Plantinum Blonde Bob</h4>
+                    <div class="star">⭐⭐⭐⭐⭐(32)</div>
+                    <p>Bold plantinum blonder precision bob, pre-coloured, heat-safe virgin hair, HD lace..</p>
+
+                    <div class="product-down">
+                         <div>₦55,000</div>
+                         <strike>₦62,000</strike>
+                    </div>
+                    <button>add to cart</button>
+                </div>
+
+                <div class="content">
+                    <img src="images/sleek wig.jpg" alt="">
+                    <div class="small">straight</div>
+                    <h4>Jet Black Sleek</h4>
+                    <div class="star">⭐⭐⭐⭐⭐(35)</div>
+                    <p>Mirror-smooth straight wig with anti-frizz coating, natural jet black, silky, sleek and...</p>
+                    <div>₦35,000</div>
+                    <button>add to cart</button>
+                </div>
+
+                <div class="content">
+                    <img src="images/Ombre brown hair.jpg" alt="">
+                    <span class="trend">Trending</span>
+
+                    <div class="small">Colored</div>
+                    <h4>Ombre Honey Brown</h4>
+                    <div class="star">⭐⭐⭐⭐⭐(38)</div>
+                    <p>Hand-dyed ombre from dark roots to warm honey brown tips, silky smooth texture.</p>
+                    <div>₦48,000</div>
+                    <button>add to cart</button>
+                </div>
+
+                <div class="content">
+                    <img src="images/kinky afro crown.webp" alt="">
+                    <div class="small">Curly</div>
+                    <h4>Kinky Afro Crown</h4>
+                    <div class="star">⭐⭐⭐⭐⭐(41)</div>
+                    <p>Full, voluminous kinky afro, 100% natural look, lightweight breathable cap.</p>
+
+                    <div class="product-down">
+                        <div>₦32,000</div> 
+                        <strike>₦30,000</strike>
+                    </div>
+                    <button>add to cart</button>
+                </div>
+
+                <div class="content">
+                    <img src="images/Burgundy water wave.webp" alt="">
+                    <span class="new">New</span>
+
+                    <div class="small">Colored</div>
+                    <h4>Burgundy water wave</h4>
+                    <div class="start">⭐⭐⭐⭐⭐(44)</div>
+                    <p>Rich burgundy water wave with incredible movement.Glueless HD lace, pre-styled....</p>
+                    <div>₦50,000</div>
+                    <button>add to cart</button>
+                </div>
+
+                <div class="content">
+                    <img src="images/Natural brown hair.jpg" alt="">
+                    <div class="small">Straight</div>
+                    <h4>Natural brown straight</h4>
+                    <div class="star">⭐⭐⭐⭐⭐(47)</div>
+                    <p>Classic natural brown straight wig for everyday glamour. Medium density..</p>
+                    <div>₦36,000</div>
+                    <button>add to cart</button>
+                </div>
+
+                <div class="content">
+                    <img src="images/pixie cut.jpg" alt="">
+                    <span class="trend">Trending</span>
+
+                    <div class="small">Short</div>
+                    <h4>Pixie Cut Chic</h4>
+                    <div class="star">⭐⭐⭐⭐⭐(50)</div>
+                    <p>Bold Fashion-forward pixie cut. layered styling, super-soft feel. The brave short cut..</p>
+                    <div>₦28,000</div>
+                    <button>add to cart</button>
+                </div>
+
+                <div class="content">
+                    <img src="images/Rose color.jpg" alt="">
+                    <span class="limit">Limited</span>
+
+                    <div class="small">Colored</div>
+                    <h4>Rose Gold Waves</h4>
+                    <div class="star">⭐⭐⭐⭐⭐(53)</div>
+                    <p>Dreamy rose gold waves. Limited edition, hand-toned for depth and dimension.</p>
+
+                    <div class="product-down">
+                         <div>₦58,000</div>
+                         <strike>₦60,000</strike>
+                    </div>
+                    <button>add to cart</button>
+                </div>
+
+                <div class="content">
+                    <img src="images/Bob lace front.webp" alt="">
+                    <div class="small">Short</div>
+                    <h4>Bob Lace Front</h4>
+                    <div class="star">⭐⭐⭐⭐⭐(56)</div>
+                    <p>Sleek sophisticated lace front bob. Clean lines, flawless finish, perfect for every...</p>
+                    <div>₦30,000</div>
+                    <button>add to cart</button>
+                </div>
+
+            </div>
+
+
+         </section>
+         <!-- section ends here -->
+
+
+         <!-- section starts here -->
+    <section class="image-section" id="service">
+
+         <div class="img-wrapper"  data-aos="fade-right">
+            <img src="images/Wig_Stylists.webp" alt="Wig Image">
+
+            <div class="quote-card">
+            "Every woman deserves to feel like royalty."
+            </div>
+        </div>
+
+        <div class="text-box" data-aos="fade-down-left">
+            <p class="small-title">OUR STORY</p>
+            <h1>Beauty Born in <span>Lagos</span></h1>
+
+            <p>Glamour Wig was born from a simple belief: premium hair shouldn't cost a fortune. Based in Lagos and shipping globally, we source only the finest human hair wigs.</p>
+
+          <ul>
+            <li>✔ 100% Virgin Human Hair</li>
+            <li>✔ HD & Swiss Lace Options</li>
+            <li>✔ Custom Colour Available</li>
+            <li>✔ Professional Styling Tips Included</li>
+          </ul>
+
+            <a href="https://wa.me/2348027626795" class="whatsapp-btn" target="_blank">Talk to a Stylist</a>
+        </div>
+    </section>
+    <!-- section ends here -->
+
+
+    <!-- section starts here -->
+     <section class="reviews" id="review" data-aos="fade-up-right">
+            <p class="review-top">— REVIEWS —</p>
+            <h2>Queens Don't Lie ✨</h2>
+
+        <div class="review-container">
+
+    <!-- Review 1 -->
+        <div class="review-card light">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Absolutely stunning wig! The lace melted perfectly and the hair feels so soft. I've gotten so many compliments!"</p>
+
+        <div class="review-user">
+        <img src="images/BLOG-IMAGES-13.jpg" alt="">
+        <div>
+          <h4>Adaeze O.</h4>
+          <span>Lagos, Nigeria</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Review 2 -->
+    <div class="review-card dark">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">
+        "GLAMOUR Wigs exceeded every expectation. The wig arrived beautifully packaged
+        and the quality is luxury level. My go-to boutique now!"
+      </p>
+
+      <div class="review-user">
+        <img src="images/a-smiling-woman-wearing-a-colorful-head-wrap-photo.jpg" alt="">
+        <div>
+          <h4>Kemi A.</h4>
+          <span>Abuja, Nigeria</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Review 3 -->
+    <div class="review-card light">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">
+        "Shipped to the UK in just 5 days! Incredible quality and the WhatsApp
+        support was so helpful. Absolutely love it!"
+      </p>
+
+      <div class="review-user">
+        <img src="images/Busola-Dakolo.jpg" alt="">
+        <div>
+          <h4>Fatima M.</h4>
+          <span>London, UK</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- section ends here -->
+
+
+<!-- footer starts here -->
+ <footer>
+    <div class="footer-carrier">
+        <div class="field">
+            <h1>Glamour wigs</h1>
+            <p>Premium wigs for women who know their worth. Lagos-based, globally shipped</p>
+            <a href="https://wa.me/2348027626795"><i class="fab fa-whatsapp"></i></a>
+            <a href=""><i class="fab fa-instagram"></i></a>
+            <a href=""><i class="fab fa-facebook"></i></a>
+            <a href=""><i class="fab fa-twitter"></i></a>
+            <a href=""><i class="fab fa-tiktok"></i></a>
+        </div>
+
+        <div class="field">
+            <h4>Shop</h4>
+
+            <li><a href="">All Wigs</a></li>
+            <li><a href="">Lace Front</a></li>
+            <li><a href="">Curly Wigs</a></li>
+            <li><a href="">Colored Wigs</a></li>
+        </div>
+
+        <div class="field">
+            <h4>Help</h4>
+            <li><a href="">WhatsApp Support</a></li>
+            <li><a href="">Shipping Info</a></li>
+            <li><a href="">Return Policy</a></li>
+            <li><a href="">Wig Care Guide</a></li>
+        </div>
+    </div>
+
+    <div class="bar">
+        <p>© 2026 Glamour premium wigs . All rights Reserved</p>
+        <p>Made with 💖 in Lagos.</p>
+    </div>
+ </footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+     <script src="script.js"></script>
+</body>
+</html>
